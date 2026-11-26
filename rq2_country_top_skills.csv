@@ -1,0 +1,21 @@
+search_country,skill,postings,rank
+Australia,communication,12860,1.0
+Australia,team collaboration,5742,2.0
+Australia,problem solving,5623,3.0
+Australia,leadership,4798,4.0
+Australia,customer service,4662,5.0
+Canada,communication,26247,1.0
+Canada,problem solving,14625,2.0
+Canada,team collaboration,12686,3.0
+Canada,customer service,11104,4.0
+Canada,leadership,10096,5.0
+United Kingdom,communication,48233,1.0
+United Kingdom,problem solving,20841,2.0
+United Kingdom,team collaboration,20696,3.0
+United Kingdom,customer service,16870,4.0
+United Kingdom,leadership,14497,5.0
+United States,communication,468971,1.0
+United States,customer service,243867,2.0
+United States,problem solving,230929,3.0
+United States,team collaboration,218575,4.0
+United States,leadership,154290,5.0

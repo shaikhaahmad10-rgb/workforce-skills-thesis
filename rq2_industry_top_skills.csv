@@ -1,0 +1,91 @@
+industry_section_name,skill,postings,rank
+Accommodation and food service,communication,25148,1.0
+Accommodation and food service,customer service,23415,2.0
+Accommodation and food service,team collaboration,18630,3.0
+Accommodation and food service,problem solving,11938,4.0
+Accommodation and food service,food preparation,11758,5.0
+Administrative and support service,communication,36249,1.0
+Administrative and support service,customer service,29475,2.0
+Administrative and support service,problem solving,19971,3.0
+Administrative and support service,team collaboration,14420,4.0
+Administrative and support service,leadership,10795,5.0
+"Agriculture, forestry and fishing",communication,2655,1.0
+"Agriculture, forestry and fishing",problem solving,1583,2.0
+"Agriculture, forestry and fishing",customer service,1437,3.0
+"Agriculture, forestry and fishing",team collaboration,1333,4.0
+"Agriculture, forestry and fishing",python,1041,5.0
+"Arts, entertainment and recreation",communication,2413,1.0
+"Arts, entertainment and recreation",customer service,1194,2.0
+"Arts, entertainment and recreation",problem solving,1100,3.0
+"Arts, entertainment and recreation",team collaboration,1013,4.0
+"Arts, entertainment and recreation",leadership,701,5.0
+Construction,communication,16726,1.0
+Construction,project management,13991,2.0
+Construction,problem solving,7787,3.0
+Construction,construction management,7567,4.0
+Construction,team collaboration,6230,5.0
+Education,communication,30755,1.0
+Education,problem solving,12960,2.0
+Education,team collaboration,11786,3.0
+Education,customer service,10191,4.0
+Education,leadership,9668,5.0
+Financial and insurance activities,communication,42448,1.0
+Financial and insurance activities,accounting,21139,2.0
+Financial and insurance activities,problem solving,20635,3.0
+Financial and insurance activities,customer service,20327,4.0
+Financial and insurance activities,team collaboration,19724,5.0
+Human health and social work,communication,117440,1.0
+Human health and social work,patient care,89278,2.0
+Human health and social work,nursing,82300,3.0
+Human health and social work,team collaboration,61190,4.0
+Human health and social work,problem solving,49374,5.0
+Information and communication,communication,14282,1.0
+Information and communication,python,11072,2.0
+Information and communication,problem solving,8653,3.0
+Information and communication,java,7934,4.0
+Information and communication,aws,7680,5.0
+Manufacturing,communication,17638,1.0
+Manufacturing,problem solving,11363,2.0
+Manufacturing,team collaboration,7949,3.0
+Manufacturing,leadership,7279,4.0
+Manufacturing,project management,6926,5.0
+Mining and quarrying,communication,2153,1.0
+Mining and quarrying,project management,1383,2.0
+Mining and quarrying,problem solving,1011,3.0
+Mining and quarrying,team collaboration,827,4.0
+Mining and quarrying,leadership,716,5.0
+Other service activities,communication,9956,1.0
+Other service activities,customer service,6092,2.0
+Other service activities,problem solving,4594,3.0
+Other service activities,team collaboration,4147,4.0
+Other service activities,maintenance,3025,5.0
+"Professional, scientific and technical",communication,47174,1.0
+"Professional, scientific and technical",problem solving,22799,2.0
+"Professional, scientific and technical",project management,19684,3.0
+"Professional, scientific and technical",team collaboration,18700,4.0
+"Professional, scientific and technical",data analysis,14939,5.0
+Public administration and defence,communication,663,1.0
+Public administration and defence,problem solving,371,2.0
+Public administration and defence,project management,344,3.0
+Public administration and defence,team collaboration,286,4.0
+Public administration and defence,bachelor's degree,252,5.0
+Real estate activities,communication,3764,1.0
+Real estate activities,customer service,3382,2.0
+Real estate activities,property management,2641,3.0
+Real estate activities,leasing,1770,4.0
+Real estate activities,problem solving,1749,5.0
+Transportation and storage,communication,21451,1.0
+Transportation and storage,customer service,12084,2.0
+Transportation and storage,problem solving,11100,3.0
+Transportation and storage,leadership,8826,4.0
+Transportation and storage,team collaboration,8659,5.0
+Unknown,communication,122343,1.0
+Unknown,customer service,66645,2.0
+Unknown,problem solving,62219,3.0
+Unknown,team collaboration,54693,4.0
+Unknown,leadership,47182,5.0
+Wholesale and retail trade,customer service,52240,1.0
+Wholesale and retail trade,communication,43053,2.0
+Wholesale and retail trade,problem solving,22811,3.0
+Wholesale and retail trade,team collaboration,21644,4.0
+Wholesale and retail trade,merchandising,18776,5.0

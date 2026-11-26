@@ -1,0 +1,6 @@
+data/
+*.pkl
+*.parquet
+__pycache__/
+results/skill_freq.csv
+results/skill_monthly.csv

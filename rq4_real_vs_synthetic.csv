@@ -1,0 +1,7 @@
+metric,value
+n_real,1294374.0
+n_synthetic,50000.0
+experience_mean_real,7.06
+experience_mean_synthetic,7.05
+ks_statistic,0.4401
+ks_pvalue,0.0

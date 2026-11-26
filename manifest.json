@@ -1,0 +1,20 @@
+{
+  "reported_model": {
+    "kmeans": {
+      "file": "kmeans.joblib",
+      "skill_order_file": "kmeans_skill_order.joblib",
+      "task": "cluster top-300 skills by co-occurrence similarity",
+      "n_clusters": 2,
+      "where_reported": "Chapter 4, Section 4.3.2",
+      "note": "fit on cosine similarity of co-occurrence vectors; silhouette 0.113 (weak separation)"
+    }
+  },
+  "archived_exploratory": {
+    "note": "The Random Forest classifier and linear regression were trained during an exploratory phase but are NOT reported in the thesis (the posting data lack the temporal ground truth needed to validate them). Their artifacts are in ../_archive/.",
+    "rf_classifier": "archived to _archive/rf_classifier.joblib",
+    "linear_regression": "archived to _archive/linear_regression.joblib"
+  },
+  "forecasting": {
+    "note": "The genuine prediction is the time-series forecast on the World Bank 2015-2019 skill-penetration data (src/10_forecast.py), reported in Chapter 4, Section 4.4. Naive baseline won; results in results/forecast_*.csv."
+  }
+}

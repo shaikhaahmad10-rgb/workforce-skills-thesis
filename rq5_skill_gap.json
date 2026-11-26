@@ -1,0 +1,172 @@
+{
+  "supply_latest_year": 2019,
+  "n_postings": 1294374,
+  "gap_table": [
+    {
+      "skill": "communication",
+      "supply_group": "Communication",
+      "demand_share_pct": 42.979,
+      "supply_share_pct": 0.866,
+      "gap_index": 16.51,
+      "status": "Demand > supply"
+    },
+    {
+      "skill": "problem solving",
+      "supply_group": "Problem Solving",
+      "demand_share_pct": 21.015,
+      "supply_share_pct": 0.221,
+      "gap_index": 10.13,
+      "status": "Demand > supply"
+    },
+    {
+      "skill": "customer service",
+      "supply_group": "Customer Experience",
+      "demand_share_pct": 21.362,
+      "supply_share_pct": 0.373,
+      "gap_index": 8.79,
+      "status": "Demand > supply"
+    },
+    {
+      "skill": "team collaboration",
+      "supply_group": "Teamwork",
+      "demand_share_pct": 19.909,
+      "supply_share_pct": 0.625,
+      "gap_index": 5.36,
+      "status": "Demand > supply"
+    },
+    {
+      "skill": "time management",
+      "supply_group": "Time Management",
+      "demand_share_pct": 10.971,
+      "supply_share_pct": 0.419,
+      "gap_index": 2.19,
+      "status": "Demand > supply"
+    },
+    {
+      "skill": "nursing",
+      "supply_group": "Nursing",
+      "demand_share_pct": 6.781,
+      "supply_share_pct": 0.197,
+      "gap_index": 1.99,
+      "status": "Demand > supply"
+    },
+    {
+      "skill": "sales",
+      "supply_group": "Inside Sales",
+      "demand_share_pct": 7.157,
+      "supply_share_pct": 0.392,
+      "gap_index": 0.22,
+      "status": "Similar"
+    },
+    {
+      "skill": "negotiation",
+      "supply_group": "Negotiation",
+      "demand_share_pct": 2.453,
+      "supply_share_pct": 0.421,
+      "gap_index": -2.84,
+      "status": "Supply > demand"
+    },
+    {
+      "skill": "research",
+      "supply_group": "Research",
+      "demand_share_pct": 2.624,
+      "supply_share_pct": 0.44,
+      "gap_index": -2.94,
+      "status": "Supply > demand"
+    },
+    {
+      "skill": "artificial intelligence",
+      "supply_group": "Artificial Intelligence (AI)",
+      "demand_share_pct": 0.627,
+      "supply_share_pct": 0.372,
+      "gap_index": -3.42,
+      "status": "Supply > demand"
+    },
+    {
+      "skill": "accounting",
+      "supply_group": "Financial Accounting",
+      "demand_share_pct": 2.653,
+      "supply_share_pct": 0.5,
+      "gap_index": -3.54,
+      "status": "Supply > demand"
+    },
+    {
+      "skill": "data analysis",
+      "supply_group": "Data Science",
+      "demand_share_pct": 6.846,
+      "supply_share_pct": 0.814,
+      "gap_index": -4.27,
+      "status": "Supply > demand"
+    },
+    {
+      "skill": "project management",
+      "supply_group": "Project Management",
+      "demand_share_pct": 9.275,
+      "supply_share_pct": 1.082,
+      "gap_index": -5.57,
+      "status": "Supply > demand"
+    },
+    {
+      "skill": "leadership",
+      "supply_group": "Leadership",
+      "demand_share_pct": 14.191,
+      "supply_share_pct": 1.482,
+      "gap_index": -6.74,
+      "status": "Supply > demand"
+    },
+    {
+      "skill": "cybersecurity",
+      "supply_group": "Cybersecurity",
+      "demand_share_pct": 0.461,
+      "supply_share_pct": 0.79,
+      "gap_index": -7.79,
+      "status": "Supply > demand"
+    },
+    {
+      "skill": "data science",
+      "supply_group": "Data Science",
+      "demand_share_pct": 0.365,
+      "supply_share_pct": 0.814,
+      "gap_index": -8.09,
+      "status": "Supply > demand"
+    }
+  ],
+  "tech_without_supply": [
+    {
+      "skill": "machine learning",
+      "demand_share_pct": 0.755,
+      "supply_group": null,
+      "note": "no WBG supply counterpart"
+    },
+    {
+      "skill": "cloud computing",
+      "demand_share_pct": 0.717,
+      "supply_group": null,
+      "note": "no WBG supply counterpart"
+    },
+    {
+      "skill": "python",
+      "demand_share_pct": 1.925,
+      "supply_group": null,
+      "note": "no WBG supply counterpart"
+    },
+    {
+      "skill": "sql",
+      "demand_share_pct": 1.675,
+      "supply_group": null,
+      "note": "no WBG supply counterpart"
+    },
+    {
+      "skill": "aws",
+      "demand_share_pct": 0.997,
+      "supply_group": null,
+      "note": "no WBG supply counterpart"
+    },
+    {
+      "skill": "azure",
+      "demand_share_pct": 0.555,
+      "supply_group": null,
+      "note": "no WBG supply counterpart"
+    }
+  ]
+}

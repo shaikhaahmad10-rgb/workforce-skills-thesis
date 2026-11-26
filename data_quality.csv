@@ -1,0 +1,14 @@
+metric,value
+raw_postings,1348454.0
+raw_skills_rows,1296381.0
+raw_all_sources,2644835.0
+duplicate_postings_removed,0.0
+duplicate_skills_removed,0.0
+postings_without_skills_row,52073.0
+orphan_skills_rows,0.0
+excluded_missing_job_title,0.0
+excluded_missing_skills,2007.0
+excluded_invalid_date,0.0
+experience_proxy_imputed,0.0
+retained_postings,1294374.0
+retention_rate_pct,95.99

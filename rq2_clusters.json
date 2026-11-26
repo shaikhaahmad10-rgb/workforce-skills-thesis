@@ -1,0 +1,32 @@
+{
+  "n_postings": 1294374,
+  "best_k": 2,
+  "best_silhouette": 0.1128,
+  "silhouettes": {
+    "2": 0.1128,
+    "3": 0.1018,
+    "4": 0.0495,
+    "5": 0.0714,
+    "6": 0.0751,
+    "7": 0.0635,
+    "8": 0.0818,
+    "9": 0.0852,
+    "10": 0.0735,
+    "11": 0.0759,
+    "12": 0.0799
+  },
+  "cluster_summary": [
+    {
+      "cluster": 0,
+      "size": 38,
+      "silhouette_mean": 0.057,
+      "dominant_skills": "organizational skills, multitasking, safety, quality control, verbal communication"
+    },
+    {
+      "cluster": 1,
+      "size": 262,
+      "silhouette_mean": 0.121,
+      "dominant_skills": "communication, customer service, problem solving, team collaboration, leadership"
+    }
+  ]
+}

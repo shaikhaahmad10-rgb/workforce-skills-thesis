@@ -1,0 +1,36 @@
+{
+  "n_skill_groups_forecast": 218,
+  "n_positive_slope": 89,
+  "n_emerging": 19,
+  "selected_model": "naive",
+  "model_comparison": [
+    {
+      "model": "naive",
+      "n_valid": 218,
+      "mean_rmse": 0.000907,
+      "mean_mae": 0.000907,
+      "mean_mape": 30.1
+    },
+    {
+      "model": "drift",
+      "n_valid": 218,
+      "mean_rmse": 0.001202,
+      "mean_mae": 0.001202,
+      "mean_mape": 41.01
+    },
+    {
+      "model": "ets",
+      "n_valid": 218,
+      "mean_rmse": 0.001255,
+      "mean_mae": 0.001255,
+      "mean_mape": 45.54
+    },
+    {
+      "model": "arima",
+      "n_valid": 218,
+      "mean_rmse": 0.000907,
+      "mean_mae": 0.000907,
+      "mean_mape": 30.1
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+skill,supply_group,demand_share_pct,supply_share_pct,gap_index,status
+communication,Communication,42.979,0.866,16.51,Demand > supply
+problem solving,Problem Solving,21.015,0.221,10.13,Demand > supply
+customer service,Customer Experience,21.362,0.373,8.79,Demand > supply
+team collaboration,Teamwork,19.909,0.625,5.36,Demand > supply
+time management,Time Management,10.971,0.419,2.19,Demand > supply
+nursing,Nursing,6.781,0.197,1.99,Demand > supply
+sales,Inside Sales,7.157,0.392,0.22,Similar
+negotiation,Negotiation,2.453,0.421,-2.84,Supply > demand
+research,Research,2.624,0.44,-2.94,Supply > demand
+artificial intelligence,Artificial Intelligence (AI),0.627,0.372,-3.42,Supply > demand
+accounting,Financial Accounting,2.653,0.5,-3.54,Supply > demand
+data analysis,Data Science,6.846,0.814,-4.27,Supply > demand
+project management,Project Management,9.275,1.082,-5.57,Supply > demand
+leadership,Leadership,14.191,1.482,-6.74,Supply > demand
+cybersecurity,Cybersecurity,0.461,0.79,-7.79,Supply > demand
+data science,Data Science,0.365,0.814,-8.09,Supply > demand
