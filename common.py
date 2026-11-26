@@ -14,11 +14,14 @@ import pandas as pd
 # ---------------------------------------------------------------------------
 # Paths
 # ---------------------------------------------------------------------------
-ROOT = Path(__file__).resolve().parent.parent
+# Works whether the scripts sit in a src/ folder or directly in the project folder
+ROOT = Path(__file__).resolve().parent
+if ROOT.name == "src":
+    ROOT = ROOT.parent
 DATA_DIR = ROOT / "data"
 RESULTS_DIR = ROOT / "results"
 FIGURES_DIR = ROOT / "figures"
-SRC_DIR = ROOT / "src"
+SRC_DIR = Path(__file__).resolve().parent
 
 for _d in (RESULTS_DIR, FIGURES_DIR):
     _d.mkdir(parents=True, exist_ok=True)

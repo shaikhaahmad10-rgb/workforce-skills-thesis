@@ -29,7 +29,8 @@ from common import RESULTS_DIR, SKILLS_LONG, SKILL_PENETRATION, set_seed, log
 
 set_seed()
 
-MODELS_DIR = Path(__file__).resolve().parent.parent / "models"
+from common import ROOT as _ROOT
+MODELS_DIR = _ROOT / "models"
 MODELS_DIR.mkdir(exist_ok=True)
 
 MIN_POSTINGS = 100
